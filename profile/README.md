@@ -1,0 +1,54 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="The Hades Organization: independent tools for developers." width="100%">
+</p>
+
+We make independent tools for developers. Hades is one of them: the organization started around it, grew past it and kept the name.
+
+## Tools
+
+### <img src="assets/tools/strig.svg" width="32" height="32" align="top" alt=""> Strig
+
+Decides who can do what in your app, and says why. An embedded RBAC, ABAC and ReBAC engine for Rust, Node, Bun, the browser, Python, Go and the JVM.
+
+[Website](https://strig.vercel.app) · [Source](https://github.com/The-Hades-Organization/Strig) · 1.0, stable
+
+### <img src="assets/tools/hephaestus.svg" width="32" height="32" align="top" alt=""> Hephaestus
+
+Deploys and runs Rust apps and their PostgreSQL databases on a small VPS, with one binary and no Docker.
+
+[Website](https://hephaestus-hades.vercel.app) · [Source](https://github.com/The-Hades-Organization/Hephaestus) · pre-1.0
+
+### <img src="assets/tools/zotz.svg" width="32" height="32" align="top" alt=""> Zotz
+
+Turns recorded network traffic into a simulator of the device, and measures how close it gets.
+
+[Website](https://zotz-hades.vercel.app) · [Source](https://github.com/The-Hades-Organization/Zotz) · pre-1.0
+
+### <img src="assets/tools/itzamna.svg" width="32" height="32" align="top" alt=""> Itzamna
+
+Builds landing pages by dragging blocks, and exports a complete Leptos and Axum project.
+
+[Website](https://itzamna-hades.vercel.app) · [Source](https://github.com/The-Hades-Organization/Itzamna) · pre-1.0, no release yet
+
+### <img src="assets/tools/radamanto.svg" width="32" height="32" align="top" alt=""> Radamanto
+
+Has your coding agent find a vulnerability, prove it, fix it and attack again.
+
+[Website](https://radamanto-hades.vercel.app) · pre-1.0, source not public yet
+
+### <img src="assets/tools/hades.svg" width="32" height="32" align="top" alt=""> Hades
+
+Takes a spec to a pull request in Claude Code, answers the reviews and runs your PRs locally. The merge stays with you. The interface is in Portuguese.
+
+[Website](https://hades-skill.vercel.app/en/) · [Source](https://github.com/The-Hades-Organization/Hades-Skill) · no release yet
+
+## Smaller tools that go with Hades
+
+Each one is written in Rust, with a CLI and a desktop app. Their READMEs are in Portuguese.
+
+- [Argos](https://github.com/The-Hades-Organization/Argos): a canvas of agents, terminals and notes
+- [Caronte](https://github.com/The-Hades-Organization/Caronte): packs agent context, encrypted, to move it between machines
+- [Cerberus](https://github.com/The-Hades-Organization/Cerberus): quality guards for what agents produce
+- [Minos](https://github.com/The-Hades-Organization/Minos): builds and publishes pages from the output of Hades
+- [Moirai](https://github.com/The-Hades-Organization/Moirai): estimates the cost of a plan and compares it with real use
+- [Thanatos](https://github.com/The-Hades-Organization/Thanatos): post-mortems of agents and sessions

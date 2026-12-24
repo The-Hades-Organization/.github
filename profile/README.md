@@ -6,6 +6,8 @@
 
 We make independent tools for developers: authorization, deployment, device simulation, security, page building and coding agents.
 
+[Website](https://the-hades-organization.vercel.app)
+
 ## Tools
 
 ### <img src="assets/tools/strig.svg" width="32" height="32" align="top" alt=""> Strig
@@ -46,7 +48,7 @@ Takes a spec to a pull request in Claude Code, answers the reviews and runs your
 
 ## Smaller tools that go with Hades
 
-Each one is written in Rust, with a CLI and a desktop app. Their READMEs are in Portuguese.
+Each one is written in Rust, with a CLI and a desktop app.
 
 - [Argos](https://github.com/The-Hades-Organization/Argos): a canvas of agents, terminals and notes
 - [Caronte](https://github.com/The-Hades-Organization/Caronte): packs agent context, encrypted, to move it between machines

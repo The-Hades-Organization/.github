@@ -6,6 +6,8 @@
 
 Fazemos ferramentas independentes para desenvolvedores: autorização, deploy, simulação de dispositivos, segurança, criação de páginas e agentes de código.
 
+[Site](https://the-hades-organization.vercel.app/pt-br/)
+
 ## Ferramentas
 
 ### <img src="assets/tools/strig.svg" width="32" height="32" align="top" alt=""> Strig

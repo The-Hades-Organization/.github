@@ -2,6 +2,8 @@
   <img src="assets/banner.svg" alt="The Hades Organization: independent tools for developers." width="100%">
 </p>
 
+**English** · [Português (Brasil)](https://github.com/The-Hades-Organization/.github/blob/main/profile/README.pt-BR.md)
+
 We make independent tools for developers. Hades is one of them: the organization started around it, grew past it and kept the name.
 
 ## Tools

@@ -4,7 +4,7 @@
 
 [English](https://github.com/The-Hades-Organization/.github/blob/main/profile/README.md) · **Português (Brasil)**
 
-Fazemos ferramentas independentes para desenvolvedores. O Hades é uma delas: a organização começou em volta dele, cresceu além dele e manteve o nome.
+Fazemos ferramentas independentes para desenvolvedores: autorização, deploy, simulação de dispositivos, segurança, criação de páginas e agentes de código.
 
 ## Ferramentas
 

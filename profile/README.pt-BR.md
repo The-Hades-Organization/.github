@@ -1,0 +1,56 @@
+<p align="center">
+  <img src="assets/banner.pt-BR.svg" alt="The Hades Organization: ferramentas independentes para desenvolvedores." width="100%">
+</p>
+
+[English](https://github.com/The-Hades-Organization/.github/blob/main/profile/README.md) · **Português (Brasil)**
+
+Fazemos ferramentas independentes para desenvolvedores. O Hades é uma delas: a organização começou em volta dele, cresceu além dele e manteve o nome.
+
+## Ferramentas
+
+### <img src="assets/tools/strig.svg" width="32" height="32" align="top" alt=""> Strig
+
+Decide quem pode fazer o quê no seu app e diz por quê. Um motor embutido de RBAC, ABAC e ReBAC para Rust, Node, Bun, navegador, Python, Go e JVM.
+
+[Site](https://strig.vercel.app) · [Código](https://github.com/The-Hades-Organization/Strig) · 1.0, estável
+
+### <img src="assets/tools/hephaestus.svg" width="32" height="32" align="top" alt=""> Hephaestus
+
+Publica e mantém no ar apps Rust e seus bancos PostgreSQL numa VPS pequena, com um só binário e sem Docker.
+
+[Site](https://hephaestus-hades.vercel.app/pt-br/) · [Código](https://github.com/The-Hades-Organization/Hephaestus) · pré-1.0
+
+### <img src="assets/tools/zotz.svg" width="32" height="32" align="top" alt=""> Zotz
+
+Transforma tráfego de rede gravado em um simulador do dispositivo e mede o quanto ele se aproxima do original.
+
+[Site](https://zotz-hades.vercel.app/pt-br/) · [Código](https://github.com/The-Hades-Organization/Zotz) · pré-1.0
+
+### <img src="assets/tools/itzamna.svg" width="32" height="32" align="top" alt=""> Itzamna
+
+Monta landing pages arrastando blocos e exporta um projeto completo em Leptos e Axum.
+
+[Site](https://itzamna-hades.vercel.app/pt-br/) · [Código](https://github.com/The-Hades-Organization/Itzamna) · pré-1.0, ainda sem release
+
+### <img src="assets/tools/radamanto.svg" width="32" height="32" align="top" alt=""> Radamanto
+
+Faz o seu agente de código achar uma vulnerabilidade, provar, corrigir e atacar de novo.
+
+[Site](https://radamanto-hades.vercel.app/pt-br/) · pré-1.0, código ainda não público
+
+### <img src="assets/tools/hades.svg" width="32" height="32" align="top" alt=""> Hades
+
+Leva a spec até o pull request no Claude Code, responde aos reviews e roda suas PRs localmente. O merge é sempre seu.
+
+[Site](https://hades-skill.vercel.app) · [Código](https://github.com/The-Hades-Organization/Hades-Skill) · ainda sem release
+
+## Ferramentas menores que acompanham o Hades
+
+Cada uma é escrita em Rust, com CLI e app de desktop.
+
+- [Argos](https://github.com/The-Hades-Organization/Argos): um canvas de agentes, terminais e notas
+- [Caronte](https://github.com/The-Hades-Organization/Caronte): empacota o contexto dos agentes, cifrado, para levar de uma máquina a outra
+- [Cerberus](https://github.com/The-Hades-Organization/Cerberus): guardas de qualidade para o que os agentes produzem
+- [Minos](https://github.com/The-Hades-Organization/Minos): monta e publica páginas a partir das saídas do Hades
+- [Moirai](https://github.com/The-Hades-Organization/Moirai): estima o custo de um plano e compara com o uso real
+- [Thanatos](https://github.com/The-Hades-Organization/Thanatos): post-mortems de agentes e sessões

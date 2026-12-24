@@ -4,7 +4,7 @@
 
 **English** · [Português (Brasil)](https://github.com/The-Hades-Organization/.github/blob/main/profile/README.pt-BR.md)
 
-We make independent tools for developers. Hades is one of them: the organization started around it, grew past it and kept the name.
+We make independent tools for developers: authorization, deployment, device simulation, security, page building and coding agents.
 
 ## Tools
 

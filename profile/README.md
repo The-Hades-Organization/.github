@@ -50,7 +50,7 @@ Takes a spec to a pull request in Claude Code, answers the reviews and runs your
 
 Copies game saves from one Android phone to another, without root, and keeps backups of them. For players: it works with Terraria, Stardew Valley and TheoTown. The app is in Portuguese.
 
-[Website](https://heimdall-hades.vercel.app) · [Source](https://github.com/The-Hades-Organization/Heimdall) · in development, no release yet
+[Website](https://heimdall-hades.vercel.app) · [Source](https://github.com/The-Hades-Organization/Heimdall) · [Download](https://github.com/The-Hades-Organization/Heimdall/releases/latest)
 
 ## Smaller tools that go with Hades
 

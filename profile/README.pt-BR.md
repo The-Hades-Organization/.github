@@ -14,31 +14,31 @@ Fazemos ferramentas independentes para desenvolvedores: autorização, deploy, s
 
 Decide quem pode fazer o quê no seu app e diz por quê. Um motor embutido de RBAC, ABAC e ReBAC para Rust, Node, Bun, navegador, Python, Go e JVM.
 
-[Site](https://strig.vercel.app) · [Código](https://github.com/The-Hades-Organization/Strig) · 1.0, estável
+[Site](https://strig.vercel.app) · [Código](https://github.com/The-Hades-Organization/Strig) · estável
 
 ### <img src="assets/tools/hephaestus.svg" width="32" height="32" align="top" alt=""> Hephaestus
 
 Publica e mantém no ar apps Rust e seus bancos PostgreSQL numa VPS pequena, com um só binário e sem Docker.
 
-[Site](https://hephaestus-hades.vercel.app/pt-br/) · [Código](https://github.com/The-Hades-Organization/Hephaestus) · pré-1.0
+[Site](https://hephaestus-hades.vercel.app/pt-br/) · [Código](https://github.com/The-Hades-Organization/Hephaestus) · estável
 
 ### <img src="assets/tools/zotz.svg" width="32" height="32" align="top" alt=""> Zotz
 
 Transforma tráfego de rede gravado em um simulador do dispositivo e mede o quanto ele se aproxima do original.
 
-[Site](https://zotz-hades.vercel.app/pt-br/) · [Código](https://github.com/The-Hades-Organization/Zotz) · pré-1.0
+[Site](https://zotz-hades.vercel.app/pt-br/) · [Código](https://github.com/The-Hades-Organization/Zotz) · estável
 
 ### <img src="assets/tools/itzamna.svg" width="32" height="32" align="top" alt=""> Itzamna
 
 Monta landing pages arrastando blocos e exporta um projeto completo em Leptos e Axum.
 
-[Site](https://itzamna-hades.vercel.app/pt-br/) · [Código](https://github.com/The-Hades-Organization/Itzamna) · pré-1.0, ainda sem release
+[Site](https://itzamna-hades.vercel.app/pt-br/) · [Código](https://github.com/The-Hades-Organization/Itzamna) · estável
 
-### <img src="assets/tools/radamanto.svg" width="32" height="32" align="top" alt=""> Radamanto
+### <img src="assets/tools/rhadamanthys.svg" width="32" height="32" align="top" alt=""> Rhadamanthys
 
 Faz o seu agente de código achar uma vulnerabilidade, provar, corrigir e atacar de novo.
 
-[Site](https://radamanto-hades.vercel.app/pt-br/) · pré-1.0, código ainda não público
+[Site](https://rhadamanthys-hades.vercel.app/pt-br/) · [Código](https://github.com/The-Hades-Organization/Rhadamanthys) · estável
 
 ### <img src="assets/tools/hades.svg" width="32" height="32" align="top" alt=""> Hades
 
@@ -56,7 +56,7 @@ Copia saves de jogos de um celular Android para outro, sem root, e guarda backup
 
 Cada uma é escrita em Rust, com CLI e app de desktop.
 
-- [Argos](https://github.com/The-Hades-Organization/Argos): um canvas de agentes, terminais e notas
+- [Argos](https://github.com/The-Hades-Organization/Argos): um canvas de agentes, terminais e notas ([site](https://argos-hades.vercel.app/pt-br/), estável)
 - [Caronte](https://github.com/The-Hades-Organization/Caronte): empacota o contexto dos agentes, cifrado, para levar de uma máquina a outra
 - [Cerberus](https://github.com/The-Hades-Organization/Cerberus): guardas de qualidade para o que os agentes produzem
 - [Minos](https://github.com/The-Hades-Organization/Minos): monta e publica páginas a partir das saídas do Hades

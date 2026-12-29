@@ -50,7 +50,7 @@ Leva a spec até o pull request no Claude Code, responde aos reviews e roda suas
 
 Copia saves de jogos de um celular Android para outro, sem root, e guarda backups deles. Para quem joga: funciona com Terraria, Stardew Valley e TheoTown.
 
-[Site](https://heimdall-hades.vercel.app/pt-br/) · em desenvolvimento, código ainda não público
+[Site](https://heimdall-hades.vercel.app/pt-br/) · [Código](https://github.com/The-Hades-Organization/Heimdall) · em desenvolvimento, ainda sem release
 
 ## Ferramentas menores que acompanham o Hades
 

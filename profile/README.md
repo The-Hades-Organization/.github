@@ -4,7 +4,7 @@
 
 **English** · [Português (Brasil)](https://github.com/The-Hades-Organization/.github/blob/main/profile/README.pt-BR.md)
 
-We make independent tools for developers: authorization, deployment, device simulation, security, page building and coding agents.
+We make independent tools for developers: authorization, deployment, device simulation, security, page building and coding agents. And one app for players, Heimdall.
 
 [Website](https://the-hades-organization.vercel.app)
 
@@ -45,6 +45,12 @@ Has your coding agent find a vulnerability, prove it, fix it and attack again.
 Takes a spec to a pull request in Claude Code, answers the reviews and runs your PRs locally. The merge stays with you. The interface is in Portuguese.
 
 [Website](https://hades-skill.vercel.app/en/) · [Source](https://github.com/The-Hades-Organization/Hades-Skill) · no release yet
+
+### <img src="assets/tools/heimdall.svg" width="32" height="32" align="top" alt=""> Heimdall
+
+Copies game saves from one Android phone to another, without root, and keeps backups of them. For players: it works with Terraria, Stardew Valley and TheoTown. The app is in Portuguese.
+
+[Website](https://heimdall-hades.vercel.app) · [Source](https://github.com/The-Hades-Organization/Heimdall) · in development, no release yet
 
 ## Smaller tools that go with Hades
 

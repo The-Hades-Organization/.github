@@ -4,7 +4,7 @@
 
 [English](https://github.com/The-Hades-Organization/.github/blob/main/profile/README.md) · **Português (Brasil)**
 
-Fazemos ferramentas independentes para desenvolvedores: autorização, deploy, simulação de dispositivos, segurança, criação de páginas e agentes de código.
+Fazemos ferramentas independentes para desenvolvedores: autorização, deploy, simulação de dispositivos, segurança, criação de páginas e agentes de código. E um app para quem joga, o Heimdall.
 
 [Site](https://the-hades-organization.vercel.app/pt-br/)
 
@@ -45,6 +45,12 @@ Faz o seu agente de código achar uma vulnerabilidade, provar, corrigir e atacar
 Leva a spec até o pull request no Claude Code, responde aos reviews e roda suas PRs localmente. O merge é sempre seu.
 
 [Site](https://hades-skill.vercel.app) · [Código](https://github.com/The-Hades-Organization/Hades-Skill) · ainda sem release
+
+### <img src="assets/tools/heimdall.svg" width="32" height="32" align="top" alt=""> Heimdall
+
+Copia saves de jogos de um celular Android para outro, sem root, e guarda backups deles. Para quem joga: funciona com Terraria, Stardew Valley e TheoTown.
+
+[Site](https://heimdall-hades.vercel.app/pt-br/) · em desenvolvimento, código ainda não público
 
 ## Ferramentas menores que acompanham o Hades
 
